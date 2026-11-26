@@ -11,9 +11,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const PLACARD =
   "Stapler, c. 1998. Steel, black plastic. Instrument of the Binding Rite: " +
-  "two sheets joined forever, then filed away and never parted. " +
+  "two sheets joined forever, then filed away, never to part. " +
   "Gift of the Department of Unfinished Business.";
 
+if (PLACARD.includes("\n") || PLACARD.includes("\r")) {
+  throw new Error("Placard must be exactly one line.");
+}
 if (PLACARD.length > 180) {
   throw new Error(`Placard is ${PLACARD.length} characters, over the 180 limit.`);
 }
