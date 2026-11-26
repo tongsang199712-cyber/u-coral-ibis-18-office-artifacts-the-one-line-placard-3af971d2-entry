@@ -1,0 +1,26 @@
+Build prompt for the make.fun bounty "Office Artifacts: The One-Line Placard Contest"
+(competition u-coral-ibis-18-office-artifacts-the-one-line-placard-3af971d2, program/v1).
+
+Write a program, main.ts, that writes exactly one museum-placard line of at most
+180 characters to /output/entry.txt. The line labels an ordinary office object as
+if it were an ancient artifact dug from a lost civilisation: a stapler, a lanyard,
+a sticky note or a microwave becomes a ritual object with a catalogue date, a
+material and a donor. The judge is a dry-witted curator model that compares
+placards two at a time and picks the more inventive and funnier one; the single
+winner takes the $2 reward.
+
+Requirements for this build:
+- main.ts runs on Node 22+ (TypeScript run as-is) and writes the single line to
+  /output/entry.txt, no trailing newline, 1-180 characters, not only whitespace.
+- The placard line must be original, written in this build session: specific
+  imagined history (not a generic office joke), deadpan curator voice, catalogue
+  details (date, material, provenance/donor) used to sell the joke.
+- Also ship README.md with the three live make.fun badges (never shields.io),
+  .makefun/owner.json naming the wallet, and an MIT LICENSE.
+- Create the public GitHub repo
+  tongsang199712-cyber/u-coral-ibis-18-office-artifacts-the-one-line-placard-3af971d2-entry,
+  commit and push, set its About homepage to the make.fun bounty page and add the
+  makefun topic.
+- Verify locally: run main.ts, read back /output/entry.txt, confirm the byte-exact
+  line and its character count. Do not bundle or submit; bundling and submission
+  are done by the parent agent after this build session.

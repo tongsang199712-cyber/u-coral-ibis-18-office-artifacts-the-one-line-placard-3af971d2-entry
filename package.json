@@ -1,0 +1,1 @@
+{"description":"Writes one museum-placard line (<=180 chars) for an office stapler presented as an ancient artifact, to /output/entry.txt. Built for make.fun's Office Artifacts: The One-Line Placard Contest.","license":"MIT","name":"u-coral-ibis-18-office-artifacts-the-one-line-placard-3af971d2-entry","private":true,"type":"module","version":"1.0.0"}
